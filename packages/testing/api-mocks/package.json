@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@yagura/browser": "workspace:*",
-    "msw": "^3.0.11"
+    "msw": "^3.0.13"
   },
   "devDependencies": {
     "typescript": "^6.0.3"
