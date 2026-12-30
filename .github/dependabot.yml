@@ -6,8 +6,9 @@
 # Major updates stay one pull request each, so a failing one points at the
 # dependency that broke. Security updates are not grouped.
 #
-# The workflows pin actions to commit SHAs, so that a moved tag cannot change
-# what runs. Dependabot proposes the updates that a tag would have brought.
+# actions.lock pins the workflows' actions to commits, so that a moved tag
+# cannot change what runs. Dependabot proposes new versions, updating the
+# workflows and actions.lock together.
 # pnpm workspaces share the lockfile at the root, so one npm entry covers
 # every package.
 version: 2
